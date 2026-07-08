@@ -12,21 +12,21 @@ variable "environment_tag" {
   default     = "Automation"
 }
 
-variable "region"{
+variable "region" {
   description = "The region Terraform deploys your instance"
   default     = "us-east-1"
 }
 
-variable "vpc_id"{
-    default="vpc-0abd0d7b572ed19f6"
+variable "vpc_id" {
+  default = "vpc-0abd0d7b572ed19f6"
 }
 
 variable "subnets" {
   type = list(string)
-  default=[
+  default = [
     "subnet-036118b0d306cf833",
     "subnet-03503680c728a9e55"
-   ]
+  ]
 }
 
 variable "PATH_TO_PUBLIC_KEY" {
