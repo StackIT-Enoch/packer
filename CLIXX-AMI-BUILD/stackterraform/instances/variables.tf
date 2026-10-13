@@ -42,5 +42,5 @@ variable "test_aws_access_key" {
 }
 
 variable "test_aws_secret_key" {
-    default    =  "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  default = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
 }
